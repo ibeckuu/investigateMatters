@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/InvestigateMatters.Application/InvestigateMatters.Application.csproj" />
+    <Project Path="src/InvestigateMatters.Desktop/InvestigateMatters.Desktop.csproj" />
+    <Project Path="src/InvestigateMatters.Domain/InvestigateMatters.Domain.csproj" />
+    <Project Path="src/InvestigateMatters.ImportCli/InvestigateMatters.ImportCli.csproj" />
+    <Project Path="src/InvestigateMatters.Infrastructure/InvestigateMatters.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/InvestigateMatters.Tests/InvestigateMatters.Tests.csproj" />
+  </Folder>
+</Solution>

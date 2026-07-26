@@ -1,0 +1,28 @@
+<Window x:Class="InvestigateMatters.Desktop.ItemWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="アイテム編集" Height="270" Width="540"
+        ResizeMode="NoResize" WindowStartupLocation="CenterOwner">
+    <DockPanel Background="{StaticResource PanelBrush}">
+        <Border DockPanel.Dock="Top" Background="{StaticResource PrimaryBrush}" Padding="14,9">
+            <TextBlock Text="アイテム編集" Foreground="White" FontSize="19"/>
+        </Border>
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal"
+                    HorizontalAlignment="Right" Margin="12">
+            <Button Content="保存" IsDefault="True" Click="Save_Click"/>
+            <Button Content="キャンセル" IsCancel="True"/>
+        </StackPanel>
+        <Grid Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="130"/><ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Text="アイテム番号 *" VerticalAlignment="Center"/>
+            <TextBox x:Name="ItemNumberText" Grid.Column="1" MaxLength="7"/>
+            <TextBlock Grid.Row="1" Text="型番 *" VerticalAlignment="Center"/>
+            <TextBox x:Name="DescriptionText" Grid.Row="1" Grid.Column="1" MaxLength="32"/>
+        </Grid>
+    </DockPanel>
+</Window>

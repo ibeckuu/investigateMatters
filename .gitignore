@@ -1,0 +1,8 @@
+bin/
+obj/
+.packages/
+*.user
+*.suo
+*.xlsx
+*.xlsm
+!matters_template.xlsx

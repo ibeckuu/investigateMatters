@@ -1,0 +1,36 @@
+<Window x:Class="InvestigateMatters.Desktop.SalesPersonWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="営業担当者編集" Height="360" Width="520"
+        ResizeMode="NoResize" WindowStartupLocation="CenterOwner">
+    <DockPanel Background="{StaticResource PanelBrush}">
+        <Border DockPanel.Dock="Top" Background="{StaticResource PrimaryBrush}" Padding="14,9">
+            <TextBlock Text="営業担当者編集" Foreground="White" FontSize="19"/>
+        </Border>
+        <StackPanel DockPanel.Dock="Bottom" Orientation="Horizontal"
+                    HorizontalAlignment="Right" Margin="12">
+            <Button Content="保存" IsDefault="True" Click="Save_Click"/>
+            <Button Content="キャンセル" IsCancel="True"/>
+        </StackPanel>
+        <Grid Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="130"/><ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Text="ID" VerticalAlignment="Center"/>
+            <TextBox x:Name="IdText" Grid.Column="1" IsReadOnly="True"/>
+            <TextBlock Grid.Row="1" Text="姓（漢字）*" VerticalAlignment="Center"/>
+            <TextBox x:Name="KanjiLastText" Grid.Row="1" Grid.Column="1" MaxLength="32"/>
+            <TextBlock Grid.Row="2" Text="名（漢字）*" VerticalAlignment="Center"/>
+            <TextBox x:Name="KanjiFirstText" Grid.Row="2" Grid.Column="1" MaxLength="32"/>
+            <TextBlock Grid.Row="3" Text="姓（カナ）*" VerticalAlignment="Center"/>
+            <TextBox x:Name="KanaLastText" Grid.Row="3" Grid.Column="1" MaxLength="32"/>
+            <TextBlock Grid.Row="4" Text="名（カナ）*" VerticalAlignment="Center"/>
+            <TextBox x:Name="KanaFirstText" Grid.Row="4" Grid.Column="1" MaxLength="32"/>
+        </Grid>
+    </DockPanel>
+</Window>
